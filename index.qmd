@@ -2,7 +2,7 @@
 title: "Regresión lineal Múltiple"
 subtitle: "Fundamentos teóricos, ejercicio"
 author: 
-  - name: Jeimy Katherine Reyes Reyes<br>Jassir Alfonso Medina Rodriguez<br>Geraldin López Muñoz<br>Ángela María Casas Salgado<br> Jefferson Stiven Castro Agudelo
+  - name: Jeimy Katherine Reyes Reyes<br>Jassir Alfonso Medina Rodríguez<br>Geraldin López Muñoz<br>Ángela María Casas Salgado<br> Jefferson Stiven Castro Agudelo
     affiliation: "Escuela Superior de Administración Pública"
     affiliation-url: "https://www.esap.edu.co/"
 date: today
@@ -26,7 +26,6 @@ format:
     link-external-newwindow: true
     code-overflow: scroll
     favicon: favicon.ico
-    css: estilos.css
     
 editor: visual
 
@@ -49,7 +48,7 @@ options(
 
 ```{=html}
 <div style="position:absolute; top:10px; right:10px;">
-<img src="Logo_esap.png" width="180">
+<img src="Logo_Esap.png" width="180">
 </div>
 ```
 
